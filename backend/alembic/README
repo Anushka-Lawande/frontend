@@ -1,0 +1,114 @@
+# OfficerIQ Backend API
+
+OfficerIQ is a learning platform backend built using FastAPI and PostgreSQL. It provides authentication, role-based access control, content management, lesson tracking, bookmarks, dashboard statistics, MCQ management, and MCQ attempt tracking.
+
+## Tech Stack
+
+* FastAPI
+* PostgreSQL
+* SQLAlchemy
+* Alembic
+* JWT Authentication
+* Pydantic
+
+## Features
+
+### Authentication
+
+* User Registration
+* User Login
+* JWT Token Authentication
+* Current User API
+
+### Role-Based Access Control
+
+* Teacher Access Protection
+* Student Access Control
+
+### Content Management
+
+* Subjects
+* Units
+* Subtopics
+* Lessons
+
+### Learning Progress
+
+* Lesson Progress Tracking
+* Dashboard Statistics
+* Bookmarks
+
+### Assessment System
+
+* MCQ Management
+* MCQ Attempt Tracking
+* Automatic Answer Validation
+
+## API Modules
+
+* Authentication
+* Subjects
+* Units
+* Subtopics
+* Lessons
+* Lesson Progress
+* Dashboard
+* Bookmarks
+* MCQs
+* MCQ Attempts
+
+## Database Setup
+
+Run migrations:
+
+```bash
+alembic upgrade head
+```
+
+## Run Project
+
+Create virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate virtual environment:
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run server:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+## API Documentation
+
+Swagger UI:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## Implemented Security
+
+* JWT Authentication
+* Password Hashing
+* Protected Routes
+* Teacher Role Authorization
+* User-Specific Bookmarks
+* User-Specific Lesson Progress
+* User-Specific MCQ Attempts
+
+## Project Status
+
+Backend development completed with core APIs, authentication, authorization, content management, progress tracking, dashboard analytics, bookmarks, and MCQ assessment modules.
